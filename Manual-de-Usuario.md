@@ -35,5 +35,5 @@ Al iniciar la aplicación, el usuario accederá a una pantalla de login donde de
 * Modificar trajes
 
 
-💡 Para todo esto necesitan, obviamente, logearse antes.                                                                                                              
+💡 Para todo esto necesitan logearse antes.                                                                                                              
 ⚠️ Los oficiales pueden modificar solo sus propias citas.
