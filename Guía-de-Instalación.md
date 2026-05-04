@@ -1,6 +1,9 @@
 ### REQUISITOS PREVIOS
 - Java 17
 - Sistema de gestión de base de datos (MySQL recomendado)
+
+***
+
 ### PASOS DEL CONFIGURACIÓN
 **CLONAR EL REPOSITORIO**                               
 [git clone https://github.com/Hooligans-DAW.git](https://github.com/enzo2212ruiz/Hooligans-DAW.git)  
@@ -16,7 +19,7 @@ Este es el script que conectamos al proyecto de eclipse.
 El proyecto utiliza una libreria externa .jar, el cual no me deja adjuntar ya que markdown no lo permite.                   
 **Cómo añadirlo en Eclipse:**
 1. Clic derecho en el proyecto
-1. Build Path → Configure Build Path
-1. Libraries → Add External JARs
+1. Build Path -> Configure Build Path
+1. Libraries -> Add External JARs
 1. Seleccionar el archivo .jar ya instalado
 1. Apply and Close
