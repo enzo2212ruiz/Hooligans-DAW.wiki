@@ -13,7 +13,7 @@
 Este es el script que conectamos al proyecto de eclipse.
 
 **INSTALACIÓN DE DEPENCIAS**
-El proyecto utiliza una libreria externa .jar, el cual no me deja adjuntar ya que markdown no lo permite.
+El proyecto utiliza una libreria externa .jar, el cual no me deja adjuntar ya que markdown no lo permite.                   
 **Cómo añadirlo en Eclipse:**
 1. Clic derecho en el proyecto
 1. Build Path → Configure Build Path
