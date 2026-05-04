@@ -9,7 +9,6 @@
 
 
 **IMPORTACIÓN DEL SCRIPT**
-mysql -u root -p ednamoda < ednamoda.sql
-
+[ednamoda.sql](https://github.com/user-attachments/files/27346278/ednamoda.sql)
 
 **INSTALACIÓN DE DEPENCIAS**
