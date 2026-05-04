@@ -34,4 +34,4 @@ Al iniciar la aplicación, el usuario accederá a una pantalla de login donde de
 
 
 💡 Para todo esto necesitan logearse antes.                                                                                                              
-⚠️ Los oficiales pueden modificar solo sus propias citas.
+:warning: Los oficiales pueden modificar solo sus propias citas.
