@@ -13,4 +13,4 @@ Además, el desarrollo sigue el modelo MVC para mantener una buena organización
 1. Design.com
 1. Visual Paradigm
 
-[Ir a Guía de Instalación](https://github.com/enzo2212ruiz/Hooligans-DAW/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n)
+### [Guía de Instalación](https://github.com/enzo2212ruiz/Hooligans-DAW/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n)
