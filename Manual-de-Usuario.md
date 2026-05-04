@@ -30,6 +30,10 @@ Al iniciar la aplicación, el usuario accederá a una pantalla de login donde de
 * Añadir empleados
 * Borrar empleados
 * Modificar empleados
+* Añadir trajes
+* Borrar trajes
+* Modificar trajes
+
 
 💡 Para todo esto necesitan, obviamente, logearse antes.                                                                                                              
 ⚠️ Los oficiales pueden modificar solo sus propias citas.
