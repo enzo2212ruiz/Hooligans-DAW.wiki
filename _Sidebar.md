@@ -2,3 +2,4 @@
 1. [[Manual de Usuario]]
 * >[[crear clientes]]
 1. [[Guía de Instalación]]
+1. [[FAQ y Solución de Problemas]]
