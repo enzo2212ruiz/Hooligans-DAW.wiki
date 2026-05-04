@@ -1,6 +1,6 @@
 ### REQUISITOS PREVIOS
-- Java 17
-- Sistema de gestión de base de datos (MySQL recomendado)
+- Eclipse IDE 2023-09 o cualquier de 2022 en adelante.
+- MySQL 8.0
 
 ***
 
