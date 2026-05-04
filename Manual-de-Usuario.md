@@ -17,7 +17,7 @@ Al iniciar la aplicación, el usuario accederá a una pantalla de login donde de
 
 ![alt](https://github.com/user-attachments/assets/57152085-9bf3-4d25-8e1b-180686ccacd0)
 
-
+:warning: Solo puede ver sus citas y nada más.
 **OFICIAL**
 * Pantalla inicial
 
