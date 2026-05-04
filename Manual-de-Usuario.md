@@ -9,6 +9,7 @@ Al iniciar la aplicación, el usuario accederá a una pantalla de login donde de
 
 ### FUNCIONALIDADES
 **APRENDIZ**
+* Pantalla inicial
 * Ver sus citas
 
 **OFICIAL**
