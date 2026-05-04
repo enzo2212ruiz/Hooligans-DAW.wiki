@@ -33,4 +33,4 @@ Al iniciar la aplicación, el usuario accederá a una pantalla de login donde de
 * Modificar trajes
 
 
-:bulb: Para todo esto necesitan logearse antes.                                                                                                              :warning: Los oficiales pueden modificar solo sus propias citas.
+:bulb: Para todo esto necesitan logearse antes.                                                                                                               :warning: Los oficiales pueden modificar solo sus propias citas.
