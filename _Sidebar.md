@@ -1,6 +1,6 @@
 1. [[Home]]
 1. [[Manual de Usuario]]
-* >[[Pestaña cita]]
+* >[[Pantalla inicial aprendiz]]
 * >[[Crear cita]]
 * >[[Modificar cita]]
 * >[[Borrar cita]]
