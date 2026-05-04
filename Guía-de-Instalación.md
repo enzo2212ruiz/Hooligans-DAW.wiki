@@ -7,6 +7,8 @@
                           
 **CONFIGURACIÓN DE VARIABLES DE ENTORNOS(.env)**
 
+
 **IMPORTACIÓN DEL SCRIPT**
+mysql -u root -p ednamoda < ednamoda.sql
 
 **INSTALACIÓN DE DEPENCIAS**
