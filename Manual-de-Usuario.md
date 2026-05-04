@@ -30,16 +30,16 @@ Al iniciar la aplicación, el usuario accederá a una pantalla de login donde de
 * Editar sus citas
 
 Al pinchar en el botón editar seleccionando una de sus citas, el oficial podrá modificar:
-* Fecha
-* Hora
-* Duración
-* Taller
-* Responsable
-* Traje
+1. Fecha
+1. Hora
+1. Duración
+1. Taller
+1. Responsable
+1. Traje
 
 ![alt](https://github.com/user-attachments/assets/8bfaac89-8b0f-49b2-b39b-cb336956b1b2)
 
-Como se ve en la siguiente imagen solo puede editar sus citas
+:warning: Como se ve en la siguiente imagen solo puede editar sus citas
 
 ![alt](https://github.com/user-attachments/assets/3f765d8e-7115-423f-8731-d9a0300e0b19)
 
@@ -55,59 +55,98 @@ Al pinchar en el botón de crear cita nos aparecerá el mismo formulario de ante
 
 ![alt](https://github.com/user-attachments/assets/da326fb0-3561-4258-9411-805fb85af15c)
 
+* Añadir citas
+
+![alt](https://github.com/user-attachments/assets/e2e7cb8f-b393-4b1c-955f-a562397eb486)
+* Eliminar cita
+
+Al eliminar cualquier cosa primero sale este mensaje que se asegura de que si quieras eliminarlo.
+
+![alt](https://github.com/user-attachments/assets/ca4b009b-7b94-4b97-9c72-dcf93c16caef)
+![alt](https://github.com/user-attachments/assets/d4573b4d-68de-44c2-94cb-e0179149ffa8)
 * Editar citas
 
 Puede editar cualquier cita de cualquier empleado, aparece la misma ventana que al oficial.
 
 ![alt](https://github.com/user-attachments/assets/953268af-c30a-415a-8391-5e3c71277a67)
-* Crear citas
-
-![alt](https://github.com/user-attachments/assets/e2e7cb8f-b393-4b1c-955f-a562397eb486)
-* Eliminar cita
-
-Primero sale este mensaje que se asegura de que si quieras eliminar esa cita.
-
-![alt](https://github.com/user-attachments/assets/ca4b009b-7b94-4b97-9c72-dcf93c16caef)
-![alt](https://github.com/user-attachments/assets/d4573b4d-68de-44c2-94cb-e0179149ffa8)
 * Pantalla clientes
 
 ![alt](https://github.com/user-attachments/assets/87538bbd-5bf7-4cca-871e-684bd7173c9d)
 * Añadir clientes
 
-![alt](url)
+Al pinchar en el botón de añadir, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
+1.Nombre
+1.Superpoder
+
+![alt](https://github.com/user-attachments/assets/cdc4ceeb-adfc-486b-9f12-ca1af661cf06)
 * Eliminar clientes
 
-
+![alt](https://github.com/user-attachments/assets/3d0869c7-4fda-41bc-8cde-586453985c8c)
+![alt](https://github.com/user-attachments/assets/9a128905-d42e-47e3-9165-fc7baf03bbc0)
 * Editar clientes
 
+Al pinchar en el botón editar nos sale el mismo formulario pero rellenado con los datos originales, os cuales podemos editar.
+![alt](https://github.com/user-attachments/assets/f1848194-aa45-4f92-82c2-f42de3ecfad7)
+* Pantalla talleres
 
+![alt](https://github.com/user-attachments/assets/98ab305e-18cb-430e-89df-a202a7737104)
 * Añadir talleres
 
-
+Al pinchar en el botón de añadir, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
+1. Nombre
+1. Tipo
+![alt](<img width="1232" height="737" alt="image" src="https://github.com/user-attachments/assets/9279a1d0-610d-463c-9f53-5bfe072d8a9d" />)
 * Eliminar talleres
 
+![alt](https://github.com/user-attachments/assets/74adf803-08cd-40f8-88d6-416f90508923)
+![alt](https://github.com/user-attachments/assets/b809d8f7-9306-4c12-a17b-76a873e0ac8f)
+* Editar talleres
 
-* Editar clientes
+Al pinchar en el botón editar nos sale el mismo formulario pero rellenado con los datos originales, os cuales podemos editar.
 
+![alt](https://github.com/user-attachments/assets/d76bd93c-c7df-4940-bf14-9b60b93e7be6)
+* Pantalla empleados
 
+![alt](https://github.com/user-attachments/assets/98643ff8-3ca7-44a3-baac-70214c0a47d4)
 * Añadir empleados
 
+Al pinchar en el botón de añadir, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
+1. Nombre
+1. Apodo
+1. Contraseña
+1. Categoría
+
+![alt](https://github.com/user-attachments/assets/a0435c34-67e3-424f-8002-3e9026c603c4)
+:bulb: La contraseña siempre aparecerá oculta.
 
 * Eliminar empleados
 
+![alt](https://github.com/user-attachments/assets/270cdce6-5731-4be5-bc96-8652d5514b78)
+![alt](https://github.com/user-attachments/assets/4777a88d-1330-4b6a-8700-c176d1bc64ee)
+* Editar empleados
 
-* Editar clientes
+Al pinchar en el botón editar nos sale el mismo formulario pero rellenado con los datos originales, os cuales podemos editar.
 
+![alt](https://github.com/user-attachments/assets/23a3c9ea-e32a-4d03-9ac6-21bdd16c4d85)
+* Pantalla trajes
 
+![alt](https://github.com/user-attachments/assets/93e8ebfd-fb82-465c-ad93-106d9f683933)
 * Añadir trajes
 
+Al pinchar en el botón de añadir, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
+1. Nombre
+1. Estado
+1. Cliente
 
+![alt](https://github.com/user-attachments/assets/a9ae1597-9593-49ac-980a-f1c80b87b834)
 * Eliminar trajes
 
+![alt](https://github.com/user-attachments/assets/d6d67179-f7a2-4e6e-976d-9308dfddb68a)
+![alt](https://github.com/user-attachments/assets/05a98185-07a8-47be-a4ba-8c9a0db98a31)
+* Editar trajes
 
-* Editar clientes
+Al pinchar en el botón editar nos sale el mismo formulario pero rellenado con los datos originales, os cuales podemos editar.
 
-
+![alt](https://github.com/user-attachments/assets/95d3d075-95c3-4122-852d-c800c9380f15)
 
 :bulb: Para todo esto necesitan logearse antes.                                                     
-:warning: Los oficiales pueden modificar solo sus propias citas.
