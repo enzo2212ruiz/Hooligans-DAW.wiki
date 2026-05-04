@@ -3,6 +3,8 @@ Al iniciar la aplicación, el usuario accederá a una pantalla de login donde de
 
 :bulb: Asegúrate de introducir correctamente tus credenciales.
 
+***
+
 ### FUNCIONALIDADES
 **APRENDIZ**
 * Ver sus citas
