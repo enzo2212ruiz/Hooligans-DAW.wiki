@@ -1,9 +1,14 @@
 # Hooligans-DAW wiki
 ![Banner](https://github.com/user-attachments/assets/d9ab3579-97c2-4106-afb2-76946aeecb92)
+
+***
+
 ### DESCRIPCIÓN
 Los objetivos principales consisten en el desarrollo de una aplicación capaz de gestionar clientes, trajes, empleados y citas, apoyándose en una base de datos relacional diseñada específicamente para almacenar toda la información de forma estructurada. La aplicación implementa operaciones básicas de gestión de datos, permitiendo crear, consultar, modificar y eliminar registros de manera eficiente.
 
 Además, el desarrollo sigue el modelo MVC para mantener una buena organización del código y aplica los conocimientos adquiridos en Programación, Bases de Datos y Entornos de Desarrollo. El proyecto se lleva a cabo en equipo utilizando herramientas como GitHub y se planifica mediante una metodología ágil, favoreciendo una evolución progresiva y bien estructurada del sistema.
+
+***
 
 ### STACK TECNOLÓGICO
 
@@ -22,5 +27,7 @@ Trello
 Visual Paradigm 
 
 ![Visual Paradigm](https://github.com/user-attachments/assets/66ba3505-e4df-4c35-ae36-8d9419117034)            
+
+***
 
 ### [GUÍA DE INSTALACIÓN](https://github.com/enzo2212ruiz/Hooligans-DAW/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n)
