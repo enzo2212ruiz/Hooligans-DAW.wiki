@@ -6,8 +6,11 @@
 
 ### PASOS DEL CONFIGURACIÓN
 **CLONAR EL REPOSITORIO**                               
-[git clone https://github.com/Hooligans-DAW.git](https://github.com/enzo2212ruiz/Hooligans-DAW.git)  
-                          
+Lo primero debemos descargar el proyecto desde GitHub a nuestro ordenador, para ello usamos el comando:                                    
+* [git clone https://github.com/Hooligans-DAW.git](https://github.com/enzo2212ruiz/Hooligans-DAW.git)                             
+
+Este comando crea una copia local del proyecto en tu ordenador, descargando todo el código, carpetas y archivos necesarios para poder trabajar con él.
+                        
 **CONFIGURACIÓN DE VARIABLES DE ENTORNOS(.env)**
 
 
