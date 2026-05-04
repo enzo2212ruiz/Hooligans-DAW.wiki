@@ -1,5 +1,5 @@
 1. [[Home]]
 1. [[Manual de Usuario]]
 * >[[crear clientes]]
-1. [[Guía de Instalación]]
-1. [[FAQ y Solución de Problemas]]
+3. [[Guía de Instalación]]
+4. [[FAQ y Solución de Problemas]]
