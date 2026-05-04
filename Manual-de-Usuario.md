@@ -67,7 +67,7 @@ Al pinchar en el botón Nueva, aparece una ventana con un fomulario en el cual d
 ![alt](https://github.com/user-attachments/assets/e2e7cb8f-b393-4b1c-955f-a562397eb486)
 * Eliminar cita
 
-Al eliminar cualquier cosa primero sale este mensaje que se asegura de que si quieras eliminarlo.
+:warning: Al eliminar cualquier cosa primero sale este mensaje que se asegura de que si quieras eliminarlo.
 
 ![alt](https://github.com/user-attachments/assets/ca4b009b-7b94-4b97-9c72-dcf93c16caef)
 ![alt](https://github.com/user-attachments/assets/d4573b4d-68de-44c2-94cb-e0179149ffa8)
