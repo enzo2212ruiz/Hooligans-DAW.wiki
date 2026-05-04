@@ -31,12 +31,6 @@ Al iniciar la aplicación, el usuario accederá a una pantalla de login donde de
 * Editar sus citas
 
 Al pinchar en el botón editar seleccionando una de sus citas, el oficial podrá modificar:
-1. Fecha
-1. Hora
-1. Duración
-1. Taller
-1. Responsable
-1. Traje
 
 ![alt](https://github.com/user-attachments/assets/8bfaac89-8b0f-49b2-b39b-cb336956b1b2)
 
@@ -83,8 +77,6 @@ Puede editar cualquier cita de cualquier empleado, aparece la misma ventana que 
 * Añadir clientes
 
 Al pinchar en el botón Nuevo, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
-1. Nombre
-1. Superpoder
 
 ![alt](https://github.com/user-attachments/assets/cdc4ceeb-adfc-486b-9f12-ca1af661cf06)
 * Eliminar clientes
@@ -104,9 +96,6 @@ Al pinchar en el botón editar nos sale el mismo formulario pero rellenado con l
 
 Al pinchar en el botón Nuevo, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
 
-1. Nombre
-1. Tipo
-
 ![alt](https://github.com/user-attachments/assets/9279a1d0-610d-463c-9f53-5bfe072d8a9d)
 * Eliminar talleres
 
@@ -124,11 +113,6 @@ Al pinchar en el botón editar nos sale el mismo formulario pero rellenado con l
 * Añadir empleados
 
 Al pinchar en el botón Nuevo, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
-
-1. Nombre
-1. Apodo
-1. Contraseña
-1. Categoría
 
 ![alt](https://github.com/user-attachments/assets/a0435c34-67e3-424f-8002-3e9026c603c4)
 
@@ -150,10 +134,6 @@ Al pinchar en el botón editar nos sale el mismo formulario pero rellenado con l
 * Añadir trajes
 
 Al pinchar en el botón Nuevo, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
-
-1. Nombre
-1. Estado
-1. Cliente
 
 ![alt](https://github.com/user-attachments/assets/a9ae1597-9593-49ac-980a-f1c80b87b834)
 * Eliminar trajes
