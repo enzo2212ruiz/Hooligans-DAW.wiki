@@ -7,7 +7,7 @@ Otra cosa a tener en cuanta es que coincidan el URL, la contraseña y el usuario
 ***
 
 ### PERMISOS DE USUARIO
-Dependiendo de las credenciales que tengas entraras como uno de los tres tipos de empleados (Aprendiz, Oficial o Maestro), los cuales ya se muestra que permisos tiene cada uno en la página [Manual de Usuario](https://github.com/enzo2212ruiz/Hooligans-DAW/wiki/Manual-de-Usuario). 
+Dependiendo de las credenciales que introduzcas, entraras como uno de los tres tipos de empleados (Aprendiz, Oficial o Maestro), los cuales ya se muestra que permisos tiene cada uno en la página [Manual de Usuario](https://github.com/enzo2212ruiz/Hooligans-DAW/wiki/Manual-de-Usuario). 
 
 ***
 
