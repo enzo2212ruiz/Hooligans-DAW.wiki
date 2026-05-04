@@ -8,7 +8,7 @@
 **CONFIGURACIÓN DE VARIABLES DE ENTORNOS(.env)**
 
 
-**IMPORTACIÓN DEL SCRIPT**
+**IMPORTACIÓN DEL SCRIPT**                                     
 [ednamoda.sql](https://github.com/user-attachments/files/27346278/ednamoda.sql)
 
 **INSTALACIÓN DE DEPENCIAS**
