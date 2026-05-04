@@ -11,11 +11,11 @@
 **CONFIGURACIÓN DE VARIABLES DE ENTORNOS(.env)**
 
 
-**IMPORTACIÓN DEL SCRIPT**                                     
+**IMPORTACIÓN DEL SCRIPT**                                                
 [ednamoda.sql](https://github.com/user-attachments/files/27346278/ednamoda.sql)
 Este es el script que conectamos al proyecto de eclipse.
 
-**INSTALACIÓN DE DEPENCIAS**
+**INSTALACIÓN DE DEPENCIAS**                          
 El proyecto utiliza una libreria externa .jar, el cual no me deja adjuntar ya que markdown no lo permite.                   
 **Cómo añadirlo en Eclipse:**
 1. Clic derecho en el proyecto
