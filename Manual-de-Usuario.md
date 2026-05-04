@@ -1,6 +1,7 @@
 ### INICIO
 Al iniciar la aplicación, el usuario accederá a una pantalla de login donde deberá introducir su usuario y contraseña. Dependiendo de su rol (Aprendiz, Oficial o Maestro), tendrá acceso a diferentes opciones dentro del sistema.
-[hola](https://github.com/user-attachments/assets/93472cd3-522b-4098-90cc-eb13014bdafd)
+
+![hola](https://github.com/user-attachments/assets/6961dc82-91e8-4989-8600-f9431e900713)
 
 :bulb: Asegúrate de introducir correctamente tus credenciales.
 
