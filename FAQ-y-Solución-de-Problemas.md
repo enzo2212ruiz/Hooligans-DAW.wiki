@@ -1,4 +1,7 @@
 ### ERROR DE CONEXIÓN A BD
+Hay que asegurarse bien de que la base de datos de MySQL este conectada en el **puerto 3306**.
+
+Otra cosa a tener en cuanta es que coincidan el URL, la contraseña y el usuario en la clase "ConexionBD", ya que si no coinciden dara un error al intentar conectarse a la base de datos.
 
 
 ***
