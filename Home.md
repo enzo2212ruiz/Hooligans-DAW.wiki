@@ -13,7 +13,7 @@ Eclipse
 MySql
 
 ![MySql](https://github.com/user-attachments/assets/413ed3f7-65e1-4204-a57d-2f9f6a7443c5)              
-GitHu
+GitHub
 
 ![GitHub](https://github.com/user-attachments/assets/87f3ba11-656f-4298-a832-ab00a13a2d5a)          
 Trello
