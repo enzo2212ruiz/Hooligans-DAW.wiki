@@ -18,6 +18,7 @@ Al iniciar la aplicación, el usuario accederá a una pantalla de login donde de
 ![alt](https://github.com/user-attachments/assets/57152085-9bf3-4d25-8e1b-180686ccacd0)
 
 :warning: Solo puede ver sus citas y nada más.
+
 **OFICIAL**
 * Pantalla inicial
 
@@ -57,6 +58,8 @@ Al pinchar en el botón de crear cita nos aparecerá el mismo formulario de ante
 
 * Añadir citas
 
+Al pinchar en el botón Nueva, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
+
 ![alt](https://github.com/user-attachments/assets/e2e7cb8f-b393-4b1c-955f-a562397eb486)
 * Eliminar cita
 
@@ -74,7 +77,8 @@ Puede editar cualquier cita de cualquier empleado, aparece la misma ventana que 
 ![alt](https://github.com/user-attachments/assets/87538bbd-5bf7-4cca-871e-684bd7173c9d)
 * Añadir clientes
 
-Al pinchar en el botón de añadir, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
+Al pinchar en el botón Nuevo, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
+
 1.Nombre
 1.Superpoder
 
@@ -86,16 +90,18 @@ Al pinchar en el botón de añadir, aparece una ventana con un fomulario en el c
 * Editar clientes
 
 Al pinchar en el botón editar nos sale el mismo formulario pero rellenado con los datos originales, os cuales podemos editar.
+
 ![alt](https://github.com/user-attachments/assets/f1848194-aa45-4f92-82c2-f42de3ecfad7)
 * Pantalla talleres
 
 ![alt](https://github.com/user-attachments/assets/98ab305e-18cb-430e-89df-a202a7737104)
 * Añadir talleres
 
-Al pinchar en el botón de añadir, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
+Al pinchar en el botón Nuevo, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
+
 1. Nombre
 1. Tipo
-![alt](<img width="1232" height="737" alt="image" src="https://github.com/user-attachments/assets/9279a1d0-610d-463c-9f53-5bfe072d8a9d" />)
+![alt](https://github.com/user-attachments/assets/9279a1d0-610d-463c-9f53-5bfe072d8a9d)
 * Eliminar talleres
 
 ![alt](https://github.com/user-attachments/assets/74adf803-08cd-40f8-88d6-416f90508923)
@@ -110,7 +116,8 @@ Al pinchar en el botón editar nos sale el mismo formulario pero rellenado con l
 ![alt](https://github.com/user-attachments/assets/98643ff8-3ca7-44a3-baac-70214c0a47d4)
 * Añadir empleados
 
-Al pinchar en el botón de añadir, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
+Al pinchar en el botón Nuevo, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
+
 1. Nombre
 1. Apodo
 1. Contraseña
@@ -133,7 +140,8 @@ Al pinchar en el botón editar nos sale el mismo formulario pero rellenado con l
 ![alt](https://github.com/user-attachments/assets/93e8ebfd-fb82-465c-ad93-106d9f683933)
 * Añadir trajes
 
-Al pinchar en el botón de añadir, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
+Al pinchar en el botón Nuevo, aparece una ventana con un fomulario en el cual deberas rellenar lo siguiente:
+
 1. Nombre
 1. Estado
 1. Cliente
