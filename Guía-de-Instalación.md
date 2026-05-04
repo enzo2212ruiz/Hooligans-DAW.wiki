@@ -12,7 +12,7 @@
 
 
 **IMPORTACIÓN DEL SCRIPT**                                                
-[ednamoda.sql](https://github.com/user-attachments/files/27346278/ednamoda.sql)
+[ednamoda.sql](https://github.com/user-attachments/files/27346278/ednamoda.sql)                                               
 Este es el script utilizado para crear y estructurar la base de datos, que posteriormente conectamos al proyecto en eclipse. La conexión se realiza mediante código Java implementado dentro del propio proyecto. Todas las clases encargadas de gestionar esta conexión y el acceso a los datos se encuentran en el paquete Modelo, siguiendo correctamente el patrón  MVC (Modelo–Vista–Controlador).
 
 **INSTALACIÓN DE DEPENCIAS**                          
