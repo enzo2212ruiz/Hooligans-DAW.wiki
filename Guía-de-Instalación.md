@@ -1,5 +1,6 @@
 ### REQUISITOS PREVIOS
-
+- Java 17
+- Sistema de gestión de base de datos (MySQL recomendado)
 ### PASOS DEL CONFIGURACIÓN
 **CLONAR EL REPOSITORIO**
 
