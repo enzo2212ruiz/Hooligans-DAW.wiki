@@ -1,7 +1,7 @@
 ### INICIO
 Al iniciar la aplicación, el usuario accederá a una pantalla de login donde deberá introducir su usuario y contraseña. Dependiendo de su rol (Aprendiz, Oficial o Maestro), tendrá acceso a diferentes opciones dentro del sistema.
 
-💡 Asegúrate de introducir correctamente tus credenciales.
+:bulb: Asegúrate de introducir correctamente tus credenciales.
 
 ### FUNCIONALIDADES
 **APRENDIZ**
@@ -33,5 +33,4 @@ Al iniciar la aplicación, el usuario accederá a una pantalla de login donde de
 * Modificar trajes
 
 
-💡 Para todo esto necesitan logearse antes.                                                                                                              
-:warning: Los oficiales pueden modificar solo sus propias citas.
+:bulb: Para todo esto necesitan logearse antes.                                                                                                              :warning: Los oficiales pueden modificar solo sus propias citas.
